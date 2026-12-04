@@ -1,0 +1,80 @@
+[
+  {
+    "type": "expected_tree",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "input",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "source",
+    "named": true,
+    "root": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "test_case",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "test_case",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "close_delimiter",
+          "named": true
+        },
+        {
+          "type": "expected_tree",
+          "named": true
+        },
+        {
+          "type": "input",
+          "named": true
+        },
+        {
+          "type": "open_delimiter",
+          "named": true
+        },
+        {
+          "type": "separator",
+          "named": true
+        },
+        {
+          "type": "title",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "title",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "close_delimiter",
+    "named": true
+  },
+  {
+    "type": "open_delimiter",
+    "named": true
+  },
+  {
+    "type": "separator",
+    "named": true
+  }
+]

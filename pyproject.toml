@@ -1,0 +1,30 @@
+[build-system]
+build-backend = "setuptools.build_meta"
+requires = [ "setuptools>=62.4.0", "wheel" ]
+
+[project]
+authors = [ { email = "marian.buschsieweke@posteo.net", name = "Marian Buschsieweke" } ]
+classifiers = [
+  "Intended Audience :: Developers",
+  "Topic :: Software Development :: Compilers",
+  "Topic :: Text Processing :: Linguistic",
+  "Typing :: Typed",
+]
+description = "tree-sitter grammar for tree-sitter corpus tests"
+keywords = [ "incremental", "parsing", "tree-sitter", "tree-sitter-tests" ]
+license.text = "0BSD"
+name = "tree-sitter-tree-sitter-tests"
+readme = "README.md"
+requires-python = ">=3.10"
+version = "0.0.1"
+
+[project.urls]
+Funding = ""
+Homepage = "https://github.com/maribu/tree-sitter-tree-sitter-tests"
+
+[project.optional-dependencies]
+core = [ "tree-sitter~=0.24" ]
+
+[tool.cibuildwheel]
+build = "cp310-*"
+build-frontend = "build"
