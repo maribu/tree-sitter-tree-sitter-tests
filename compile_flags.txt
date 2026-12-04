@@ -1,0 +1,10 @@
+-std=c11
+-Wall
+-Wextra
+-Wpedantic
+-Wunused
+-Werror
+-fsanitize=address
+-fsanitize=undefined
+-Og
+-Wdocumentation

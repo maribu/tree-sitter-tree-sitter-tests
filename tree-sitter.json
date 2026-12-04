@@ -1,0 +1,42 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "tree_sitter_tests",
+      "camelcase": "TreeSitterTests",
+      "title": "tree-sitter grammar for tree-sitter corpus tests",
+      "scope": "source.tree_sitter_tests",
+      "file-types": [
+        "tests/corpus/*"
+      ],
+      "injection-regex": "^tree_sitter_tests$",
+      "class-name": "TreeSitterTreeSitterTests"
+    }
+  ],
+  "metadata": {
+    "version": "0.0.1",
+    "license": "0BSD",
+    "description": "tree-sitter grammar for tree-sitter corpus tests",
+    "authors": [
+      {
+        "name": "Marian Buschsieweke",
+        "email": "marian.buschsieweke@posteo.net",
+        "url": "https://mari-bu.de"
+      }
+    ],
+    "links": {
+      "repository": "https://github.com/maribu/tree-sitter-tree-sitter-tests",
+      "funding": ""
+    }
+  },
+  "bindings": {
+    "c": true,
+    "go": true,
+    "java": false,
+    "node": true,
+    "python": true,
+    "rust": true,
+    "swift": true,
+    "zig": true
+  }
+}
